@@ -5,26 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
   </head>
   <body>
-    <h1>LightningOutV1</h1>
-    <div id="lightningout"></div>
+    <h1>LightningOutV2</h1>
+    <script type="text/javascript" async="" src="https://wise-goat-q1su7x-dev-ed.trailblaze.my.salesforce.com/lightning/lightning.out.latest/index.iife.prod.js"></script>
 
-    <script src="https://wise-goat-q1su7x-dev-ed.trailblaze.my.site.com/builder/lightning/lightning.out.js"></script>
-    <script>
-      $Lightning.use(
-        'c:LightningOutDependencyApp', // name of the Lightning app
-        function () {
-          // Callback once framework and app loaded
-          $Lightning.createComponent(
-            'c:lightningOut', // top-level component of your app
-            {}, // attributes to set on the component when created
-            'lightningout', // the DOM location to insert the component
-            function (cmp) {
-              // callback when component is created and active on the page
-            }
-          );
-        },
-        '<Experience Site URL>' // Site endpoint
-      );
-    </script>
+<lightning-out-application app-id="1Usg50000000AfJCAU" components="c-layout-config-manager"></lightning-out-application>
+<c-layout-config-manager></c-layout-config-manager>
   </body>
 </html>
